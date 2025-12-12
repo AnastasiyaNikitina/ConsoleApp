@@ -6,7 +6,6 @@ function getRandomInt(min, max) {
 
 export function generateListNumbers() {
     let counter = getRandomInt(20, 100);
-    console.log('Counter', counter);
     let array = [];
     for (let i = 0; i < counter; i++) {
         array.push(getRandomInt(-100, 100));
